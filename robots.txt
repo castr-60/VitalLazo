@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /VitalLazo/
+Sitemap: https://castr-60.github.io/VitalLazo/sitemap.xml
